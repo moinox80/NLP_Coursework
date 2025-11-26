@@ -1,5 +1,6 @@
 # NLP Coursework
 NLP_Coursework.ipynb is the notebook and it can 
+Dataset link: https://archive.ics.uci.edu/dataset/380/youtube+spam+collection
 
 Since I've used a python environment to run the notebook, to setup one (Windows) we do:
 ```console
